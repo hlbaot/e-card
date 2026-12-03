@@ -44,7 +44,7 @@ export function CyberSecurityBusinessCard({ employee: e, url, svgRef }: {
   const brandCenterX = 235;
   const logoWidth = 330;
   const logoHeight = 278;
-  const qrSize = 156;
+  const qrSize = 175;
   const detailsTop = 226 - nameSize * .8;
   const detailsBottom = rows.length
     ? contactTop + (lineCount - 1) * lineHeight + (rows.length - 1) * rowGap + 7

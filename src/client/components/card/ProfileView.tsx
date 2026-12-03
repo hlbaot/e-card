@@ -141,9 +141,6 @@ export function ProfileView({ employee }: { employee: Employee }) {
               <p className="text-xs text-[#B6C2D9] text-center mb-3">
                 {tCard("qr.modalHint")}
               </p>
-              <p className="text-xs text-[#B6C2D9] text-center mb-3 font-mono break-all [overflow-wrap:anywhere] bg-white/[0.04] border border-white/10 px-3 py-2 rounded-lg w-full">
-                {url}
-              </p>
               <div className="grid grid-cols-1 min-[400px]:grid-cols-2 gap-2.5 w-full">
                 <button
                   type="button"
